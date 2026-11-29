@@ -45,3 +45,7 @@ Desktop.ini
 .playwright-mcp/
 test-results/
 playwright-report/
+
+
+.pi/
+AGENTS.md
