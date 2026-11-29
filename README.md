@@ -104,3 +104,4 @@ Markdown images inside the post use the same `public/images/` folder:
 ```md
 ![Description of the image](/images/my-image.webp)
 ```
+
